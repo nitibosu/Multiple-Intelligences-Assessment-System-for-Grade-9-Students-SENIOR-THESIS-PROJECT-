@@ -23,7 +23,7 @@
 3. คำนวณคะแนนและบันทึกผลลงใน Google Sheets ทันที
 
 ## My Project
-https://script.google.com/macros/library/d/1SExBsYmFTZcFDD88o4YQfYQ70yeuBpBh6KbnyVi13qmM6fwDPDgHHmyu/26
+![My Project] (https://script.google.com/macros/s/AKfycbxqYKDrLzftfZJdQo1mAQKRxfBuYJ1DwcAFQBKw47U1HG35tFHRgIg73ubPjFv37cURDA/exec)
 
 ## Screenshots
 
