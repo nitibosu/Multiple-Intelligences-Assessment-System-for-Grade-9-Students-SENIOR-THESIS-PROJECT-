@@ -22,6 +22,9 @@
 2. ระบบส่งข้อมูลผ่าน Google Apps Script
 3. คำนวณคะแนนและบันทึกผลลงใน Google Sheets ทันที
 
+##My Project
+https://script.google.com/macros/library/d/1SExBsYmFTZcFDD88o4YQfYQ70yeuBpBh6KbnyVi13qmM6fwDPDgHHmyu/26
+
 ## Screenshots
 
 ![หน้าแรก](home-page.png)
